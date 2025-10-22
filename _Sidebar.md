@@ -8,14 +8,14 @@
 ## 📘 Main Pages
 - [🏠 Home](Home)
 - [🧩 Projects Ecosystem](Projects-Ecosystem)
-- [🪶 Atexovi-Nvim](Atexovi-Nvim)
-- [🤖 Atexovi-WABase](Atexovi-WABase)
+- [🪶 Wiki Overview](Wiki-Overiview)
+
 
 ---
 
 ## 🧰 Tools & Links
 - [💚 Neovim Setup](https://github.com/atex-ovi/atexovi-nvim)
-- [📦 NPM Packages](https://www.npmjs.com/~atexovi)
+- [📦 NPM Packages](https://www.npmjs.com/atexovi-baileys)
 - [🧑‍💻 GitHub Profile](https://github.com/atex-ovi)
 
 ---
