@@ -32,7 +32,7 @@
 ---
 
 <p align="center">
-  <a href="Home">← Prev</a> • <a href="Environment Setup">Next →</a>
+  <a href="Home">← Prev</a> • <a href="Wiki Overview">Next →</a>
 </p>
 
 ---
