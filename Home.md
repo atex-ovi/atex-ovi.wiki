@@ -36,7 +36,7 @@ Here you’ll find documentation, insights, and development philosophy that conn
 Jump into any of the active projects below:
 
 - [📦 Atexovi-Nvim](https://github.com/atex-ovi/atexovi-nvim) – Advanced Neovim configuration setup.
-- [🤖 Atexovi-Wabase-Button](https://github.com/atex-ovi/atexovi-wabase-button) – Interactive WhatsApp bot base.
+- [🤖 Wabase-Button](https://github.com/atex-ovi/atexovi-wabase-button) – Interactive WhatsApp bot base.
 - [🎨 Atexovi-Theme](https://github.com/atex-ovi/atexovi-theme) – Terminal + Neovim color theme.
 - [🔌 Atexovi-Baileys](https://github.com/atex-ovi/atexovi-baileys) – Node.js Baileys API integration.
 
@@ -45,7 +45,7 @@ Jump into any of the active projects below:
 ## 💬 Connect
 - 🌍 [GitHub Profile](https://github.com/atex-ovi)
 - 📦 [npm: atexovi-baileys](https://www.npmjs.com/package/atexovi-baileys)
-- 💖 [Support via Saweria](https://saweria.co/atexovi)
+- ☕ [Support via Saweria](https://saweria.co/atexovi)
 
 ---
 
