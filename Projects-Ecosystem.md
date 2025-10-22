@@ -29,6 +29,3 @@
 > Feel free to fork, explore, and modify — that’s the Atex Ovi spirit.
 
 ---
-
-### 🔗 Back to Home
-⬅️ [[Home]]
