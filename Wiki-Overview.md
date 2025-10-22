@@ -1,36 +1,38 @@
-# 🌌 Atex Ovi Projects Ecosystem
+# 📚 Atex Ovi Wiki Overview
 
-> A curated collection of open-source projects built and maintained by **Atex Ovi**.  
-> _“Code fast. Stay minimal. Live in the terminal.”_
-
----
-
-## 🧱 Core Projects
-
-| Project | Description | Language |
-|----------|--------------|-----------|
-| [🪶 **Atexovi-Nvim**](https://github.com/atex-ovi/atexovi-nvim) | Optimized Neovim setup for Termux and Linux. | Lua |
-| [🤖 **Atexovi-Wabase-Button**](https://github.com/atex-ovi/atexovi-wabase-button) | Interactive WhatsApp Bot built with Baileys. | JavaScript |
-| [🎨 **Atexovi-Theme**](https://github.com/atex-ovi/atexovi-theme) | Custom dark terminal and editor theme. | Lua |
-| [🔌 **Atexovi-Baileys**](https://github.com/atex-ovi/atexovi-baileys) | Simplified Node.js wrapper for Baileys. | Node.js |
+> Centralized documentation for the **Atex Ovi Developer Ecosystem**  
+> _"Modern Terminal Environment for Creative Coders"_
 
 ---
 
-## 🧩 Mini Tools & Experiments
-| Tool | Description | Status |
-|------|--------------|---------|
-| **Atex Prompt** | Unicode-based custom shell prompt for Termux/Neovim. | 🔧 Work in Progress |
-| **Atex Shell Setup** | Automated lightweight bash setup script. | ✅ Stable |
-| **Atex Plugin Loader** | Lazy-loading plugin manager for Neovim. | ⚙️ Experimental |
+## 🧩 Structure
+This Wiki unifies documentation from all Atex Ovi projects and tools into one modular system:
+
+| Section | Focus |
+|----------|--------|
+| 🏠 **Home** | Personal intro, philosophy, and toolset |
+| 🌌 **Projects Ecosystem** | Repository catalog and active projects |
+| ⚙️ **Environment Setup** | Setting up Termux or Linux with Atex tools |
+| 🪶 **Atexovi-Nvim** | Configuration and documentation for Neovim setup |
+| 🎨 **Atexovi-Theme** | Theme design and color reference |
+| 🤖 **Atexovi-WABase** | WhatsApp Bot framework with Baileys integration |
 
 ---
 
-## 🔗 Related Docs
-- [📘 Wiki Overview](Wiki-Overview) — Global documentation structure  
-- [⚙️ Environment Setup](Environment-Setup) — Configure your Termux & Neovim workflow  
+## 🧠 Purpose
+The **Atex Ovi Wiki** acts as a single source of truth — merging all repositories into a coherent ecosystem.  
+It documents not only the **how**, but the **why** — focusing on philosophy, design, and developer workflow behind every project.
+
+---
+
+## 🌍 External References
+- 💚 [Atexovi-Nvim](https://github.com/atex-ovi/atexovi-nvim)  
+- 🎨 [Atexovi-Theme](https://github.com/atex-ovi/atexovi-theme)  
+- 🤖 [Atexovi-WABase-Button](https://github.com/atex-ovi/atexovi-wabase-button)  
+- 📦 [NPM: atexovi-baileys](https://www.npmjs.com/package/atexovi-baileys)
 
 ---
 
 <p align="center">
-  <sub>🄯 2025 Atex Ovi — Crafted for speed, clarity, and open collaboration.</sub>
+  <sub>🄯 2025 Atex Ovi — Open Source. Terminal Driven. Always Evolving.</sub>
 </p>
