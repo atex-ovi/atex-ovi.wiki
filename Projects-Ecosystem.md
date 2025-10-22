@@ -10,7 +10,7 @@
 | Project | Description | Language |
 |----------|--------------|-----------|
 | [🪶 **Atexovi-Nvim**](https://github.com/atex-ovi/atexovi-nvim) | Optimized Neovim setup for Termux and Linux. | Lua |
-| [🤖 **Atexovi-Wabase-Button**](https://github.com/atex-ovi/atexovi-wabase-button) | Interactive WhatsApp Bot built with Baileys. | JavaScript |
+| [🤖 **Wabase-Button**](https://github.com/atex-ovi/atexovi-wabase-button) | Interactive WhatsApp Bot built with Baileys. | JavaScript |
 | [🎨 **Atexovi-Theme**](https://github.com/atex-ovi/atexovi-theme) | Custom dark terminal and editor theme. | Lua |
 | [🔌 **Atexovi-Baileys**](https://github.com/atex-ovi/atexovi-baileys) | Simplified Node.js wrapper for Baileys. | Node.js |
 
