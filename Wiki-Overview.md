@@ -1,40 +1,36 @@
-# 📚 Atex Ovi Wiki Overview
+# 🌌 Atex Ovi Projects Ecosystem
 
-> Official documentation space for the **Atex Ovi Developer Ecosystem**  
-> _"Modern Terminal Environment for Creative Coders"_
-
----
-
-## 🧭 About
-The **Atex Ovi Wiki** serves as the central knowledge base for all Atex Ovi projects — a unified documentation space for terminal configurations, development workflows, and creative coding practices.  
-It represents the vision of a **minimal, fast, and aesthetic terminal environment** built for developers who live inside the command line.
+> A curated collection of open-source projects built and maintained by **Atex Ovi**.  
+> _“Code fast. Stay minimal. Live in the terminal.”_
 
 ---
 
-## 🧠 Development Scope
-Atex Ovi focuses on crafting a **seamless, modular workflow** across platforms, blending performance with design clarity:
+## 🧱 Core Projects
 
-- 💚 **[Atexovi-Nvim](https://github.com/atex-ovi/atexovi-nvim)** — Lua-powered Neovim setup optimized for modern development.  
-- 🖌️ **[Atexovi-Theme](https://github.com/atex-ovi/atexovi-theme)** — Unified color and style scheme for terminal, Neovim, and UI tools.  
-- 🤖 **[Atexovi-WABase](https://github.com/atex-ovi/atexovi-wabase-button)** — WhatsApp automation framework built on Node.js and Baileys.  
-- 📦 **[Atexovi-Baileys on NPM](https://www.npmjs.com/package/atexovi-baileys)** — Custom-maintained Baileys library for Node.js-based bots.  
-- 📱 **Termux Configurations** — Portable and aesthetic Linux environment on Android.  
-
----
-
-## 🧩 Purpose
-This wiki acts as a **meta-documentation layer** — connecting all Atex Ovi repositories under one structured system.  
-Each linked project contains its own in-depth documentation, while the Wiki ensures **consistency, discoverability, and clarity** across the ecosystem.
+| Project | Description | Language |
+|----------|--------------|-----------|
+| [🪶 **Atexovi-Nvim**](https://github.com/atex-ovi/atexovi-nvim) | Optimized Neovim setup for Termux and Linux. | Lua |
+| [🤖 **Atexovi-Wabase-Button**](https://github.com/atex-ovi/atexovi-wabase-button) | Interactive WhatsApp Bot built with Baileys. | JavaScript |
+| [🎨 **Atexovi-Theme**](https://github.com/atex-ovi/atexovi-theme) | Custom dark terminal and editor theme. | Lua |
+| [🔌 **Atexovi-Baileys**](https://github.com/atex-ovi/atexovi-baileys) | Simplified Node.js wrapper for Baileys. | Node.js |
 
 ---
 
-## 🌌 Vision
-> _"Atex Ovi stands for simplicity and precision — every config, theme, and line of code should feel natural inside the terminal."_
+## 🧩 Mini Tools & Experiments
+| Tool | Description | Status |
+|------|--------------|---------|
+| **Atex Prompt** | Unicode-based custom shell prompt for Termux/Neovim. | 🔧 Work in Progress |
+| **Atex Shell Setup** | Automated lightweight bash setup script. | ✅ Stable |
+| **Atex Plugin Loader** | Lazy-loading plugin manager for Neovim. | ⚙️ Experimental |
 
-All Atex Ovi projects are open, creative, and continuously evolving — merging **functionality**, **aesthetic minimalism**, and **developer empowerment**.
+---
+
+## 🔗 Related Docs
+- [📘 Wiki Overview](Wiki-Overview) — Global documentation structure  
+- [⚙️ Environment Setup](Environment-Setup) — Configure your Termux & Neovim workflow  
 
 ---
 
 <p align="center">
-  <sub>🄯 2025 Atex Ovi — Open development for creative terminal coders.</sub>
+  <sub>🄯 2025 Atex Ovi — Crafted for speed, clarity, and open collaboration.</sub>
 </p>
