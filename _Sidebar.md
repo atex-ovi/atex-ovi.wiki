@@ -12,9 +12,9 @@
 ---
 
 ## 🧰 Tools & Links
-- [💚 Neovim Setup](https://github.com/atex-ovi/atexovi-nvim)
-- [📦 NPM Packages](https://www.npmjs.com/atexovi-baileys)
-- [🧑‍💻 GitHub Profile](https://github.com/atex-ovi)
+- [Neovim Setup](https://github.com/atex-ovi/atexovi-nvim)
+- [NPM Packages](https://www.npmjs.com/atexovi-baileys)
+- [GitHub Profile](https://github.com/atex-ovi)
 
 ---
 
