@@ -48,6 +48,3 @@ Jump into any of the active projects below:
 - ☕ [Support via Saweria](https://saweria.co/atexovi)
 
 ---
-
-### 🔗 Next Page
-➡️ [[Projects Ecosystem]]
