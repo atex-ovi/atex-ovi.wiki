@@ -52,5 +52,3 @@ Jump into some of my active open-source projects:
 <p align="center">
   <a href="Projects Ecosystem">Next →</a>
 </p>
-
----
