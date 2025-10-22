@@ -34,5 +34,3 @@
 <p align="center">
   <a href="Home">← Prev</a> • <a href="Wiki Overview">Next →</a>
 </p>
-
----
