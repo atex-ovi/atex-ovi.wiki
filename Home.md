@@ -48,5 +48,3 @@ Jump into some of my active open-source projects:
 - ☕ [Support via Saweria](https://saweria.co/atexovi)
 
 ---
-
-> ✨ Continue to: [🌌 Projects Ecosystem →](Projects-Ecosystem)
