@@ -14,7 +14,7 @@
 ## 🧰 Tools & Links
 - [NPM Packages](https://www.npmjs.com/atexovi-baileys)
 - [Neovim Setup](https://github.com/atex-ovi/atexovi-nvim)
-- [Wabase-button Button](https://github.com/atex-ovi/wabase-button)
+- [Wabase-Button](https://github.com/atex-ovi/wabase-button)
 - [Atex-ovi Theme](https://github.com/atex-ovi/atexovi-theme)
 - [GitHub Profile](https://github.com/atex-ovi)
 
