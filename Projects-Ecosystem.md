@@ -32,5 +32,7 @@
 ---
 
 <p align="center">
-  <sub>🄯 2025 Atex Ovi — Crafted for speed, clarity, and open collaboration.</sub>
+  <a href="Home">← Prev</a> • <a href="Environment Setup">Next →</a>
 </p>
+
+---
