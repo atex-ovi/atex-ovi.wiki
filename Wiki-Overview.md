@@ -34,5 +34,5 @@ It documents not only the **how**, but the **why** — focusing on philosophy, d
 ---
 
 <p align="center">
-  <sub>🄯 2025 Atex Ovi — Open Source. Terminal Driven. Always Evolving.</sub>
+  <a href="Projects Ecosystem">← Prev</a>
 </p>
