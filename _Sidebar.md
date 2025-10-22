@@ -6,11 +6,9 @@
 ---
 
 ## 📘 Main Pages
-- [🏠 Home](Home)
-- [🧩 Projects Ecosystem](Projects-Ecosystem)
-- [🪶 Wiki Overview](Wiki-Overiview)
-
-
+- [[Home]]
+- [[Projects Ecosystem]]
+- [[Wiki Overview]]
 ---
 
 ## 🧰 Tools & Links
