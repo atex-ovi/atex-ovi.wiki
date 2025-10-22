@@ -1,6 +1,7 @@
 # 🌌 Atex Ovi Projects Ecosystem
 
-> A curated collection of open-source projects built and maintained by **Atex Ovi**.
+> A curated collection of open-source projects built and maintained by **Atex Ovi**.  
+> _“Code fast. Stay minimal. Live in the terminal.”_
 
 ---
 
@@ -8,24 +9,28 @@
 
 | Project | Description | Language |
 |----------|--------------|-----------|
-| [**Atexovi-Nvim**](https://github.com/atex-ovi/atexovi-nvim) | Advanced Neovim setup optimized for Termux and Linux environments. | Lua |
-| [**Atexovi-Wabase-Button**](https://github.com/atex-ovi/atexovi-wabase-button) | Interactive WhatsApp Bot powered by Baileys library. | JavaScript |
-| [**Atexovi-Theme**](https://github.com/atex-ovi/atexovi-theme) | Cyber-inspired visual theme for terminals and editors. | Lua |
-| [**Atexovi-Baileys**](https://github.com/atex-ovi/atexovi-baileys) | Node.js wrapper for Baileys with simplified structure and examples. | Node.js |
+| [🪶 **Atexovi-Nvim**](https://github.com/atex-ovi/atexovi-nvim) | Optimized Neovim setup for Termux and Linux. | Lua |
+| [🤖 **Atexovi-Wabase-Button**](https://github.com/atex-ovi/atexovi-wabase-button) | Interactive WhatsApp Bot built with Baileys. | JavaScript |
+| [🎨 **Atexovi-Theme**](https://github.com/atex-ovi/atexovi-theme) | Custom dark terminal and editor theme. | Lua |
+| [🔌 **Atexovi-Baileys**](https://github.com/atex-ovi/atexovi-baileys) | Simplified Node.js wrapper for Baileys. | Node.js |
 
 ---
 
 ## 🧩 Mini Tools & Experiments
 | Tool | Description | Status |
 |------|--------------|---------|
-| **Atex Prompt** | Custom Termux/Neovim prompt with Unicode icons and color codes. | 🔧 Work in Progress |
-| **Atex Shell Setup** | Lightweight bash environment auto-installer. | ✅ Stable |
-| **Atex Plugin Loader** | Lazy-loading utility for Neovim plugins. | ⚙️ Experimental |
+| **Atex Prompt** | Unicode-based custom shell prompt for Termux/Neovim. | 🔧 Work in Progress |
+| **Atex Shell Setup** | Automated lightweight bash setup script. | ✅ Stable |
+| **Atex Plugin Loader** | Lazy-loading plugin manager for Neovim. | ⚙️ Experimental |
 
 ---
 
-## 🧠 Developer Notes
-> Every project is designed to be modular and hackable.  
-> Feel free to fork, explore, and modify — that’s the Atex Ovi spirit.
+## 🔗 Related Docs
+- [📘 Wiki Overview](Wiki-Overview) — Global documentation structure  
+- [⚙️ Environment Setup](Environment-Setup) — Configure your Termux & Neovim workflow  
 
 ---
+
+<p align="center">
+  <sub>🄯 2025 Atex Ovi — Crafted for speed, clarity, and open collaboration.</sub>
+</p>
