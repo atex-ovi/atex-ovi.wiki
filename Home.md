@@ -1,50 +1,52 @@
-Welcome to the atex-ovi wiki!
-# 👋 Welcome to Atex Ovi Dev Wiki
+# 👋 Welcome to the Atex Ovi Developer Wiki
 
-> 💻 *Developer | Neovim Enthusiast | Open Source Contributor | Termux Lover*
+> 💻 *Developer | Neovim Enthusiast | Termux Explorer | Open Source Builder*  
+> _"Modern Terminal Environment for Creative Coders"_
 
 ---
 
 ## 🧭 About This Wiki
-This wiki serves as the **central hub** for all projects, experiments, and open-source work under **Atex Ovi**.  
-Here you’ll find documentation, insights, and development philosophy that connect every part of the **Atex Ovi ecosystem**.
+This Wiki is the **main entry point** to explore everything about the **Atex Ovi ecosystem** — from Neovim and Termux setups, to Node.js and Python-based automation tools.  
+It reflects a journey of building, experimenting, and refining the developer workflow entirely from the terminal.
 
 ---
 
 ## 🌌 Vision & Philosophy
-- ⚙️ **Simplicity over complexity** – clean and modular design is the goal.  
-- 🧩 **Terminal-first workflow** – optimizing coding inside **Termux** and **Neovim**.  
-- 🚀 **Cross-language flexibility** – using **Lua**, **JavaScript**, and **Python** together for productivity.  
-- 🧠 **Learning by building** – every project is a new layer of exploration.
+- ⚙️ **Simplicity First** – modular, readable, and maintainable setups.  
+- 🧩 **Terminal-Centric** – crafted for **Neovim** and **Termux** users.  
+- 🧠 **Learn by Building** – each repo is an experiment turned into a tool.  
+- 🚀 **Cross-Tech Harmony** – combining **Lua**, **JS**, and **Python** seamlessly.
 
 ---
 
 ## 🧰 Core Stack
 | Tool | Purpose |
 |------|----------|
-| **Neovim** | Main text editor and IDE setup |
-| **Termux** | Core development shell |
-| **Node.js** | Backend + automation scripts |
-| **Lua** | Configuration scripting for Neovim |
-| **Python** | Data, tools, and integrations |
+| **Neovim** | Primary development environment |
+| **Termux** | Mobile terminal and Linux shell |
+| **Node.js** | Scripting, bots, and CLI tools |
+| **Lua** | Config language for Neovim |
+| **Python** | Utilities and data scripts |
+| **Shell Script** | Automation and setup logic |
 | **CoC LSP** | Language support layer |
-| **Shell Script** | Environment automation |
 
 ---
 
 ## 🌐 Explore My Ecosystem
-Jump into any of the active projects below:
+Jump into some of my active open-source projects:
 
-- [📦 Atexovi-Nvim](https://github.com/atex-ovi/atexovi-nvim) – Advanced Neovim configuration setup.
-- [🤖 Wabase-Button](https://github.com/atex-ovi/atexovi-wabase-button) – Interactive WhatsApp bot base.
-- [🎨 Atexovi-Theme](https://github.com/atex-ovi/atexovi-theme) – Terminal + Neovim color theme.
-- [🔌 Atexovi-Baileys](https://github.com/atex-ovi/atexovi-baileys) – Node.js Baileys API integration.
+- [🪶 **Atexovi-Nvim**](https://github.com/atex-ovi/atexovi-nvim) — Advanced Neovim configuration for productivity.  
+- [🤖 **Wabase-Button**](https://github.com/atex-ovi/atexovi-wabase-button) — Interactive WhatsApp bot framework.  
+- [🎨 **Atexovi-Theme**](https://github.com/atex-ovi/atexovi-theme) — Unified terminal & Neovim color palette.  
+- [🔌 **Atexovi-Baileys**](https://github.com/atex-ovi/atexovi-baileys) — Simplified Baileys integration for Node.js bots.
 
 ---
 
 ## 💬 Connect
-- 🌍 [GitHub Profile](https://github.com/atex-ovi)
-- 📦 [npm: atexovi-baileys](https://www.npmjs.com/package/atexovi-baileys)
+- 🌍 [GitHub Profile](https://github.com/atex-ovi)  
+- 📦 [npm: atexovi-baileys](https://www.npmjs.com/package/atexovi-baileys)  
 - ☕ [Support via Saweria](https://saweria.co/atexovi)
 
 ---
+
+> ✨ Continue to: [🌌 Projects Ecosystem →](Projects-Ecosystem)
